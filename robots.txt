@@ -1,0 +1,36 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# AI assistants and AI-powered search — explicitly welcome.
+# Being quotable in an AI answer is the point of this site.
+User-agent: OAI-SearchBot   # ChatGPT search results
+Allow: /
+User-agent: ChatGPT-User   # user-initiated fetches from ChatGPT
+Allow: /
+User-agent: OAI-AdsBot   # ad landing-page validation
+Allow: /
+User-agent: GPTBot   # OpenAI model training
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: Google-Extended   # Gemini / AI Overviews grounding
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://carlosesteva.es/sitemap.xml
